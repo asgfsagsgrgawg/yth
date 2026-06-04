@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About — The Mensah Family</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--green:#1f4d3a;--green-dark:#143226;--gold:#d4a23a;--gold-soft:#e9c46a;--brown:#6b3f1d;--cream:#fbf5e8;--white:#fff;--shadow:0 12px 30px rgba(20,50,38,.15)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Poppins',sans-serif;color:#2a2a2a;background:var(--cream);line-height:1.7}
+  h1,h2,h3{font-family:'Playfair Display',serif;color:var(--green-dark)}
+  a{text-decoration:none;color:inherit}
+  .navbar{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:rgba(20,50,38,.95);backdrop-filter:blur(10px)}
+  .brand{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--gold-soft);font-weight:700}
+  .nav-links{display:flex;gap:28px;list-style:none}
+  .nav-links a{color:var(--cream);font-size:.95rem;transition:color .3s}
+  .nav-links a:hover,.nav-links a.active{color:var(--gold-soft)}
+  .menu-toggle{display:none;background:none;border:none;color:var(--cream);font-size:1.6rem;cursor:pointer}
+
+  .page-hero{padding:160px 6% 80px;text-align:center;background:linear-gradient(135deg,var(--green) 0%,var(--green-dark) 100%);color:var(--cream)}
+  .page-hero .eyebrow{letter-spacing:5px;font-size:.8rem;color:var(--gold-soft);text-transform:uppercase;margin-bottom:14px}
+  .page-hero h1{font-size:clamp(2.4rem,5vw,4rem);color:var(--cream)}
+  .page-hero p{max-width:680px;margin:18px auto 0;opacity:.9}
+
+  section{padding:80px 6%}
+  .container{max-width:1200px;margin:0 auto}
+  .intro{max-width:820px;margin:0 auto 60px;text-align:center;font-size:1.1rem;color:#444}
+
+  .gen-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
+  .gen-card{background:var(--white);border-radius:20px;padding:34px;box-shadow:var(--shadow);transition:transform .4s;border-left:5px solid var(--gold)}
+  .gen-card:hover{transform:translateY(-6px)}
+  .gen-card .tag{display:inline-block;background:var(--cream);color:var(--brown);padding:5px 14px;border-radius:30px;font-size:.75rem;font-weight:600;letter-spacing:1px;margin-bottom:14px;text-transform:uppercase}
+  .gen-card h3{font-size:1.5rem;margin-bottom:10px}
+  .gen-card p{color:#555;font-size:.95rem}
+
+  .values-section{background:var(--white)}
+  .values-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:40px}
+  .value-item{text-align:center;padding:30px 20px;border-radius:16px;background:var(--cream);transition:background .3s}
+  .value-item:hover{background:var(--gold-soft)}
+  .value-item .ic{font-size:2.4rem;margin-bottom:10px}
+  .value-item h4{font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--green-dark);margin-bottom:6px}
+
+  .section-title{text-align:center;margin-bottom:50px}
+  .section-title .eyebrow{display:block;color:var(--gold);letter-spacing:4px;font-size:.8rem;text-transform:uppercase;margin-bottom:10px}
+  .section-title h2{font-size:clamp(1.8rem,3.5vw,2.6rem)}
+
+  footer{background:var(--green-dark);color:var(--cream);text-align:center;padding:34px 6%}
+  footer p{opacity:.8;font-size:.9rem}
+
+  @media(max-width:780px){
+    .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--green-dark);flex-direction:column;padding:20px;gap:18px}
+    .nav-links.open{display:flex}
+    .menu-toggle{display:block}
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="brand">The Mensah Family</a>
+  <button class="menu-toggle" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  <ul class="nav-links" id="nav">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="story.html">Our Story</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="hobbies.html">Hobbies</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="page-hero">
+  <div class="eyebrow">About Us</div>
+  <h1>A Family Rooted in Ghana</h1>
+  <p>Three generations. One unshakable bond. This is the story of the Mensah household — proudly African, deeply human.</p>
+</header>
+
+<section>
+  <div class="container">
+    <p class="intro">The Mensah family began nearly a century ago in the small farming village of <strong>Asumura</strong>, nestled in the Ashanti region of Ghana. From a single mud-brick home surrounded by cocoa trees, our family has grown into a vibrant network of farmers, teachers, nurses, engineers, and entrepreneurs spread across three continents — yet always coming home for Christmas.</p>
+
+    <div class="section-title">
+      <span class="eyebrow">Our Generations</span>
+      <h2>Meet the Mensahs</h2>
+    </div>
+
+    <div class="gen-grid">
+      <article class="gen-card">
+        <span class="tag">Grandparents</span>
+        <h3>Opanyin Kwabena & Maame Akosua</h3>
+        <p>Our family's foundation. Opanyin Kwabena was a respected cocoa farmer and village elder, while Maame Akosua ran a small market stall and raised seven children. Together they taught us that wealth is measured in character, not coins.</p>
+      </article>
+      <article class="gen-card">
+        <span class="tag">Parents</span>
+        <h3>Mr. Samuel & Mrs. Adwoa Mensah</h3>
+        <p>Samuel is a secondary school headmaster in Kumasi; Adwoa, a senior nurse who has delivered more than a thousand babies. They believe education is the inheritance no thief can steal, and they have lived that creed every single day.</p>
+      </article>
+      <article class="gen-card">
+        <span class="tag">Children</span>
+        <h3>Kojo, Ama & Nana Yaw</h3>
+        <p>Kojo is a software engineer in Accra building fintech for Africa. Ama is a medical student with a passion for rural health. Nana Yaw, the youngest, is a curious 12-year-old who dreams of becoming an astronaut.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="values-section">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">Our Values</span>
+      <h2>Traditions that travel with us</h2>
+    </div>
+    <div class="values-grid">
+      <div class="value-item"><div class="ic">🙏</div><h4>Faith</h4><p>Sunday mornings begin with prayer and end with shared meals.</p></div>
+      <div class="value-item"><div class="ic">🎓</div><h4>Learning</h4><p>Every child is expected to read, ask questions, and dream loudly.</p></div>
+      <div class="value-item"><div class="ic">🌾</div><h4>Hard Work</h4><p>We rise early. We finish what we start. We honor the harvest.</p></div>
+      <div class="value-item"><div class="ic">❤️</div><h4>Love</h4><p>No member is ever too far to call, too busy to listen, too proud to forgive.</p></div>
+      <div class="value-item"><div class="ic">🎶</div><h4>Music & Dance</h4><p>From highlife to hiplife — there is always a beat in the Mensah home.</p></div>
+      <div class="value-item"><div class="ic">🍲</div><h4>Hospitality</h4><p>The pot is always big enough for one more guest.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer><p>© 2025 The Mensah Family • Made with ♥ in Kumasi & beyond</p></footer>
+</body>
+</html>

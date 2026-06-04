@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gallery — The Mensah Family</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--green:#1f4d3a;--green-dark:#143226;--gold:#d4a23a;--gold-soft:#e9c46a;--brown:#6b3f1d;--cream:#fbf5e8;--white:#fff;--shadow:0 12px 30px rgba(20,50,38,.15)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Poppins',sans-serif;color:#2a2a2a;background:var(--cream);line-height:1.6}
+  h1,h2,h3{font-family:'Playfair Display',serif;color:var(--green-dark)}
+  a{text-decoration:none;color:inherit}
+
+  .navbar{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:rgba(20,50,38,.95);backdrop-filter:blur(10px)}
+  .brand{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--gold-soft);font-weight:700}
+  .nav-links{display:flex;gap:28px;list-style:none}
+  .nav-links a{color:var(--cream);font-size:.95rem;transition:color .3s}
+  .nav-links a:hover,.nav-links a.active{color:var(--gold-soft)}
+  .menu-toggle{display:none;background:none;border:none;color:var(--cream);font-size:1.6rem;cursor:pointer}
+
+  .page-hero{padding:160px 6% 80px;text-align:center;background:linear-gradient(135deg,var(--green) 0%,var(--green-dark) 100%);color:var(--cream)}
+  .page-hero .eyebrow{letter-spacing:5px;font-size:.8rem;color:var(--gold-soft);text-transform:uppercase;margin-bottom:14px}
+  .page-hero h1{font-size:clamp(2.4rem,5vw,4rem);color:var(--cream)}
+  .page-hero p{max-width:680px;margin:18px auto 0;opacity:.9}
+
+  .gallery{max-width:1200px;margin:0 auto;padding:90px 6%;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
+  .photo-card{position:relative;overflow:hidden;border-radius:20px;box-shadow:var(--shadow);background:var(--white);transition:transform .4s,box-shadow .4s;cursor:pointer}
+  .photo-card:hover{transform:translateY(-8px);box-shadow:0 22px 40px rgba(20,50,38,.25)}
+  .photo-card .img-wrap{aspect-ratio:1/1;overflow:hidden}
+  .photo-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s ease}
+  .photo-card:hover img{transform:scale(1.1)}
+  .caption{padding:22px 24px}
+  .caption h3{font-size:1.25rem;margin-bottom:6px}
+  .caption p{color:#666;font-size:.9rem}
+  .overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(20,50,38,.85) 0%,transparent 50%);opacity:0;transition:opacity .4s;display:flex;align-items:flex-end;padding:24px;color:var(--cream);font-family:'Playfair Display',serif;font-size:1.1rem;font-style:italic}
+  .photo-card:hover .overlay{opacity:1}
+
+  footer{background:var(--green-dark);color:var(--cream);text-align:center;padding:34px 6%}
+  footer p{opacity:.8;font-size:.9rem}
+
+  @media(max-width:780px){
+    .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--green-dark);flex-direction:column;padding:20px;gap:18px}
+    .nav-links.open{display:flex}
+    .menu-toggle{display:block}
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="brand">The Mensah Family</a>
+  <button class="menu-toggle" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  <ul class="nav-links" id="nav">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="story.html">Our Story</a></li>
+    <li><a href="gallery.html" class="active">Gallery</a></li>
+    <li><a href="hobbies.html">Hobbies</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="page-hero">
+  <div class="eyebrow">Moments</div>
+  <h1>Our Family Gallery</h1>
+  <p>A handful of frames from a thousand quiet, joyful Mensah moments.</p>
+</header>
+
+<section class="gallery">
+  <figure class="photo-card">
+    <div class="img-wrap"><img src="images/family-banner.jpg" alt="The whole Mensah family"></div>
+    <div class="overlay">“Christmas in Kumasi, 2024.”</div>
+    <figcaption class="caption"><h3>All Together</h3><p>The whole family reunited for the annual Christmas gathering at our family home.</p></figcaption>
+  </figure>
+
+  <figure class="photo-card">
+    <div class="img-wrap"><img src="images/family1.jpg" alt="Grandparents on the porch"></div>
+    <div class="overlay">“Opanyin & Maame at home.”</div>
+    <figcaption class="caption"><h3>The Elders</h3><p>Grandfather Kwabena and Grandmother Akosua on the porch of their village home.</p></figcaption>
+  </figure>
+
+  <figure class="photo-card">
+    <div class="img-wrap"><img src="images/family2.jpg" alt="Dinner together"></div>
+    <div class="overlay">“Sunday jollof night.”</div>
+    <figcaption class="caption"><h3>Around the Table</h3><p>Sunday dinners — where the stories of the week become family lore.</p></figcaption>
+  </figure>
+
+  <figure class="photo-card">
+    <div class="img-wrap"><img src="images/family3.jpg" alt="Children playing football"></div>
+    <div class="overlay">“Sunset matches in the village.”</div>
+    <figcaption class="caption"><h3>The Beautiful Game</h3><p>Nana Yaw and his cousins on the village pitch — laughter is the only score that matters.</p></figcaption>
+  </figure>
+
+  <figure class="photo-card">
+    <div class="img-wrap"><img src="images/family4.jpg" alt="Kojo coding"></div>
+    <div class="overlay">“Kojo, building the future.”</div>
+    <figcaption class="caption"><h3>The Next Chapter</h3><p>Kojo working late on the fintech app helping market women across Ghana.</p></figcaption>
+  </figure>
+</section>
+
+<footer><p>© 2025 The Mensah Family • Made with ♥ in Kumasi & beyond</p></footer>
+</body>
+</html>

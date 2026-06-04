@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hobbies — The Mensah Family</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--green:#1f4d3a;--green-dark:#143226;--gold:#d4a23a;--gold-soft:#e9c46a;--brown:#6b3f1d;--cream:#fbf5e8;--white:#fff;--shadow:0 12px 30px rgba(20,50,38,.15)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Poppins',sans-serif;color:#2a2a2a;background:var(--cream);line-height:1.7}
+  h1,h2,h3{font-family:'Playfair Display',serif;color:var(--green-dark)}
+  a{text-decoration:none;color:inherit}
+
+  .navbar{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:rgba(20,50,38,.95);backdrop-filter:blur(10px)}
+  .brand{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--gold-soft);font-weight:700}
+  .nav-links{display:flex;gap:28px;list-style:none}
+  .nav-links a{color:var(--cream);font-size:.95rem;transition:color .3s}
+  .nav-links a:hover,.nav-links a.active{color:var(--gold-soft)}
+  .menu-toggle{display:none;background:none;border:none;color:var(--cream);font-size:1.6rem;cursor:pointer}
+
+  .page-hero{padding:160px 6% 80px;text-align:center;background:linear-gradient(135deg,var(--brown) 0%,var(--green-dark) 100%);color:var(--cream)}
+  .page-hero .eyebrow{letter-spacing:5px;font-size:.8rem;color:var(--gold-soft);text-transform:uppercase;margin-bottom:14px}
+  .page-hero h1{font-size:clamp(2.4rem,5vw,4rem);color:var(--cream)}
+  .page-hero p{max-width:680px;margin:18px auto 0;opacity:.9}
+
+  section{padding:80px 6%}
+  .container{max-width:1100px;margin:0 auto}
+  .section-title{text-align:center;margin-bottom:50px}
+  .section-title .eyebrow{display:block;color:var(--gold);letter-spacing:4px;font-size:.8rem;text-transform:uppercase;margin-bottom:10px}
+  .section-title h2{font-size:clamp(1.8rem,3.5vw,2.6rem)}
+
+  .hobbies-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+  .member-card{background:var(--white);border-radius:20px;padding:32px;box-shadow:var(--shadow);transition:transform .3s}
+  .member-card:hover{transform:translateY(-6px)}
+  .member-card .head{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .member-card .avatar{width:54px;height:54px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;color:var(--green-dark);font-size:1.3rem;font-weight:700}
+  .member-card h3{font-size:1.25rem;margin-bottom:2px}
+  .member-card .role{font-size:.8rem;color:var(--brown);text-transform:uppercase;letter-spacing:2px}
+  .member-card ul{list-style:none;padding-left:0}
+  .member-card ul li{padding:8px 0;border-bottom:1px dashed rgba(0,0,0,.08);display:flex;align-items:center;gap:10px}
+  .member-card ul li:last-child{border-bottom:none}
+  .member-card ul li::before{content:"●";color:var(--gold)}
+
+  .top-hobbies{background:var(--white)}
+  .top-hobbies ol{counter-reset:hobby;list-style:none;max-width:680px;margin:0 auto;padding-left:0}
+  .top-hobbies ol li{counter-increment:hobby;background:var(--cream);margin-bottom:14px;padding:18px 24px 18px 70px;border-radius:14px;position:relative;border-left:4px solid var(--gold);transition:transform .3s,background .3s}
+  .top-hobbies ol li:hover{transform:translateX(6px);background:var(--gold-soft)}
+  .top-hobbies ol li::before{content:counter(hobby);position:absolute;left:20px;top:50%;transform:translateY(-50%);font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--gold);font-weight:700}
+  .top-hobbies ol li strong{color:var(--green-dark);font-family:'Playfair Display',serif;font-size:1.1rem;display:block;margin-bottom:2px}
+  .top-hobbies ol li span{color:#666;font-size:.92rem}
+
+  footer{background:var(--green-dark);color:var(--cream);text-align:center;padding:34px 6%}
+  footer p{opacity:.8;font-size:.9rem}
+
+  @media(max-width:780px){
+    .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--green-dark);flex-direction:column;padding:20px;gap:18px}
+    .nav-links.open{display:flex}
+    .menu-toggle{display:block}
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="brand">The Mensah Family</a>
+  <button class="menu-toggle" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  <ul class="nav-links" id="nav">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="story.html">Our Story</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="hobbies.html" class="active">Hobbies</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="page-hero">
+  <div class="eyebrow">What We Love</div>
+  <h1>Our Hobbies & Passions</h1>
+  <p>From the football pitch to the kitchen, from cocoa farms to coding bootcamps — here's what keeps the Mensahs smiling.</p>
+</header>
+
+<section>
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">By Family Member</span>
+      <h2>Each of us, doing what we love</h2>
+    </div>
+
+    <div class="hobbies-grid">
+      <div class="member-card">
+        <div class="head"><div class="avatar">K</div><div><h3>Opanyin Kwabena</h3><span class="role">Grandfather</span></div></div>
+        <ul>
+          <li>Farming his small cocoa plot</li>
+          <li>Storytelling under the mango tree</li>
+          <li>Playing oware with the village elders</li>
+        </ul>
+      </div>
+
+      <div class="member-card">
+        <div class="head"><div class="avatar">A</div><div><h3>Maame Akosua</h3><span class="role">Grandmother</span></div></div>
+        <ul>
+          <li>Cooking traditional Ghanaian dishes</li>
+          <li>Singing in the church choir</li>
+          <li>Weaving kente and basketry</li>
+        </ul>
+      </div>
+
+      <div class="member-card">
+        <div class="head"><div class="avatar">S</div><div><h3>Samuel</h3><span class="role">Father</span></div></div>
+        <ul>
+          <li>Reading history & biographies</li>
+          <li>Coaching the school football team</li>
+          <li>Gardening on Saturday mornings</li>
+        </ul>
+      </div>
+
+      <div class="member-card">
+        <div class="head"><div class="avatar">A</div><div><h3>Adwoa</h3><span class="role">Mother</span></div></div>
+        <ul>
+          <li>Cooking for the whole compound</li>
+          <li>Listening to highlife music</li>
+          <li>Traveling to new cities each year</li>
+        </ul>
+      </div>
+
+      <div class="member-card">
+        <div class="head"><div class="avatar">K</div><div><h3>Kojo</h3><span class="role">Eldest Son</span></div></div>
+        <ul>
+          <li>Coding side-projects late at night</li>
+          <li>Playing the guitar</li>
+          <li>Football — five-a-side on Saturdays</li>
+        </ul>
+      </div>
+
+      <div class="member-card">
+        <div class="head"><div class="avatar">A</div><div><h3>Ama</h3><span class="role">Daughter</span></div></div>
+        <ul>
+          <li>Reading medical journals & novels</li>
+          <li>Volunteering at rural clinics</li>
+          <li>Baking experimental desserts</li>
+        </ul>
+      </div>
+
+      <div class="member-card">
+        <div class="head"><div class="avatar">N</div><div><h3>Nana Yaw</h3><span class="role">Youngest</span></div></div>
+        <ul>
+          <li>Building model rockets</li>
+          <li>Watching football with Dad</li>
+          <li>Drawing comic books</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="top-hobbies">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">Family Favorites</span>
+      <h2>Our top hobbies, in order</h2>
+    </div>
+    <ol>
+      <li><strong>Football</strong><span>The whole family stops for a Black Stars match — and most weekend evenings too.</span></li>
+      <li><strong>Cooking</strong><span>From jollof wars to fufu Sundays, the kitchen is our happy place.</span></li>
+      <li><strong>Reading</strong><span>Books are passed around like family heirlooms.</span></li>
+      <li><strong>Music</strong><span>Highlife, hiplife, gospel, jazz — the speaker is always on.</span></li>
+      <li><strong>Coding</strong><span>Kojo is teaching Nana Yaw Python on weekends.</span></li>
+      <li><strong>Farming</strong><span>Grandfather still tends his cocoa, and we all help during harvest.</span></li>
+      <li><strong>Traveling</strong><span>Every two years we plan a family trip somewhere new.</span></li>
+    </ol>
+  </div>
+</section>
+
+<footer><p>© 2025 The Mensah Family • Made with ♥ in Kumasi & beyond</p></footer>
+</body>
+</html>

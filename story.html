@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Our Story — The Mensah Family</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--green:#1f4d3a;--green-dark:#143226;--gold:#d4a23a;--gold-soft:#e9c46a;--brown:#6b3f1d;--cream:#fbf5e8;--white:#fff;--shadow:0 12px 30px rgba(20,50,38,.15)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Poppins',sans-serif;color:#2a2a2a;background:var(--cream);line-height:1.8}
+  h1,h2,h3{font-family:'Playfair Display',serif;color:var(--green-dark)}
+  a{text-decoration:none;color:inherit}
+
+  .navbar{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:rgba(20,50,38,.95);backdrop-filter:blur(10px)}
+  .brand{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--gold-soft);font-weight:700}
+  .nav-links{display:flex;gap:28px;list-style:none}
+  .nav-links a{color:var(--cream);font-size:.95rem;transition:color .3s}
+  .nav-links a:hover,.nav-links a.active{color:var(--gold-soft)}
+  .menu-toggle{display:none;background:none;border:none;color:var(--cream);font-size:1.6rem;cursor:pointer}
+
+  .page-hero{padding:160px 6% 80px;text-align:center;color:var(--cream);
+    background:linear-gradient(rgba(20,50,38,.78),rgba(107,63,29,.65)),url('images/family-banner.jpg') center/cover}
+  .page-hero .eyebrow{letter-spacing:5px;font-size:.8rem;color:var(--gold-soft);text-transform:uppercase;margin-bottom:14px}
+  .page-hero h1{font-size:clamp(2.4rem,5vw,4rem);color:var(--cream)}
+  .page-hero p{max-width:680px;margin:18px auto 0;opacity:.92}
+
+  .timeline{max-width:900px;margin:0 auto;padding:90px 6%;position:relative}
+  .timeline::before{content:"";position:absolute;left:50%;top:90px;bottom:90px;width:3px;background:var(--gold);transform:translateX(-50%)}
+  .chapter{position:relative;background:var(--white);padding:34px;border-radius:20px;box-shadow:var(--shadow);margin-bottom:50px;width:46%;transition:transform .3s}
+  .chapter:hover{transform:translateY(-4px)}
+  .chapter:nth-child(odd){margin-left:0}
+  .chapter:nth-child(even){margin-left:54%}
+  .chapter::before{content:"";position:absolute;top:30px;width:18px;height:18px;border-radius:50%;background:var(--gold);border:4px solid var(--cream)}
+  .chapter:nth-child(odd)::before{right:-63px}
+  .chapter:nth-child(even)::before{left:-63px}
+  .chapter .year{font-family:'Playfair Display',serif;color:var(--gold);font-size:1.1rem;font-weight:700;letter-spacing:2px;margin-bottom:6px}
+  .chapter h2{font-size:1.6rem;margin-bottom:12px}
+  .chapter p{color:#444;font-size:.97rem}
+
+  .quote{background:var(--green-dark);color:var(--cream);padding:80px 6%;text-align:center}
+  .quote blockquote{max-width:780px;margin:0 auto;font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(1.4rem,2.5vw,2rem);line-height:1.5}
+  .quote cite{display:block;margin-top:20px;color:var(--gold-soft);font-style:normal;font-size:.9rem;letter-spacing:3px;text-transform:uppercase}
+
+  footer{background:var(--green-dark);color:var(--cream);text-align:center;padding:34px 6%;border-top:1px solid rgba(255,255,255,.08)}
+  footer p{opacity:.8;font-size:.9rem}
+
+  @media(max-width:780px){
+    .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--green-dark);flex-direction:column;padding:20px;gap:18px}
+    .nav-links.open{display:flex}
+    .menu-toggle{display:block}
+    .timeline::before{left:20px}
+    .chapter{width:100%;margin-left:50px !important}
+    .chapter::before{left:-40px !important;right:auto !important}
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="brand">The Mensah Family</a>
+  <button class="menu-toggle" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  <ul class="nav-links" id="nav">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="story.html" class="active">Our Story</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="hobbies.html">Hobbies</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="page-hero">
+  <div class="eyebrow">A Generational Journey</div>
+  <h1>Our Story</h1>
+  <p>From a small farming village in Ghana to boardrooms, classrooms, and code editors around the world — this is how unity built a legacy.</p>
+</header>
+
+<section class="timeline">
+  <article class="chapter">
+    <div class="year">1932 · The Beginning</div>
+    <h2>A Boy in Asumura</h2>
+    <p>Our story begins with Kwabena Mensah, born in the quiet farming village of Asumura. As a boy, he walked barefoot through cocoa trees taller than his father, learning the rhythm of seasons and the dignity of soil. By the age of twenty he had planted his own cocoa farm — modest, but his own.</p>
+  </article>
+
+  <article class="chapter">
+    <div class="year">1958 · The Cocoa Years</div>
+    <h2>The Respected Farmer</h2>
+    <p>Through patience and prayer, Kwabena's farm flourished. He became one of the most respected cocoa farmers in the region, known for his fair dealings and the wisdom he offered freely. With his wife Akosua, he built a home that fed not only seven children but every neighbor who came knocking.</p>
+  </article>
+
+  <article class="chapter">
+    <div class="year">1975 · The Second Generation</div>
+    <h2>Books, Bandages and Business</h2>
+    <p>The cocoa harvests paid for school fees. One by one, the children climbed out of the farm into classrooms — Samuel became a teacher, Adwoa trained as a nurse, and others opened small shops in Kumasi. Education became the family's new currency, and it multiplied.</p>
+  </article>
+
+  <article class="chapter">
+    <div class="year">2002 · A New Century</div>
+    <h2>The Mensah Children Are Born</h2>
+    <p>Samuel and Adwoa welcomed Kojo, Ama and Nana Yaw into a household where the radio played highlife on Saturdays and the dining table was where the day's stories were tested. The grandparents, now elders, visited often — and every visit ended with a story about Asumura.</p>
+  </article>
+
+  <article class="chapter">
+    <div class="year">2024 · The Third Generation</div>
+    <h2>Code, Care & Curiosity</h2>
+    <p>Kojo writes software that helps thousands of small traders accept payments on their phones. Ama studies medicine, determined to bring quality healthcare back to villages like the one her grandfather farmed. Nana Yaw builds rockets out of cardboard and dreams of standing on Mars.</p>
+  </article>
+
+  <article class="chapter">
+    <div class="year">Today · The Thread That Holds</div>
+    <h2>Unity, Always</h2>
+    <p>What ties a cocoa farmer to a software engineer is not technology — it is values. Hard work. Education. Love of family. Every Christmas, no matter where in the world we are, we return to the same compound in Kumasi. The fire is lit, the jollof is stirred, and the story continues.</p>
+  </article>
+</section>
+
+<section class="quote">
+  <blockquote>“If you want to go fast, go alone. If you want to go far, go together.”
+  <cite>— A Mensah family motto</cite></blockquote>
+</section>
+
+<footer><p>© 2025 The Mensah Family • Made with ♥ in Kumasi & beyond</p></footer>
+</body>
+</html>
